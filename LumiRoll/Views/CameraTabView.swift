@@ -410,12 +410,14 @@ struct CameraTabView: View {
     // MARK: - Bottom Mechanical Shutter Deck
 
     private var shutterDeck: some View {
-        HStack {
+        let latestThumb: UIImage? = rollStore.items.first.flatMap { rollStore.thumbnail(for: $0) }
+        let importLabel = settings.t("Import", "导入冲洗")
+        return HStack {
             // Left: Quick Photo Library Import with Selected Film Emulsion
             PhotosPicker(selection: $importedPickerItem, matching: .images) {
                 VStack(spacing: 4) {
                     ZStack {
-                        if let latest = rollStore.items.first, let thumb = rollStore.thumbnail(for: latest) {
+                        if let thumb = latestThumb {
                             Image(uiImage: thumb)
                                 .resizable()
                                 .scaledToFill()
@@ -441,7 +443,7 @@ struct CameraTabView: View {
                             .background(Circle().fill(LumiTheme.canvas).padding(2))
                             .offset(x: 18, y: 18)
                     }
-                    Text(settings.t("Import", "导入冲洗"))
+                    Text(importLabel)
                         .font(.system(size: 10, weight: .semibold))
                         .foregroundColor(LumiTheme.muted)
                 }

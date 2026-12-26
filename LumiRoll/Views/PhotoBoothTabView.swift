@@ -94,6 +94,7 @@ struct PhotoBoothTabView: View {
                     .buttonStyle(.plain)
 
                     // Pick up to 4 Photos from Album
+                    let pickPhotosLabel = settings.t("Pick\nPhotos", "相册\n选四张")
                     PhotosPicker(
                         selection: $multiPickerItems,
                         maxSelectionCount: selectedLayout.frameCount,
@@ -102,7 +103,7 @@ struct PhotoBoothTabView: View {
                         VStack(spacing: 6) {
                             Image(systemName: "photo.stack.fill")
                                 .font(.system(size: 18, weight: .semibold))
-                            Text(settings.t("Pick\nPhotos", "相册\n选四张"))
+                            Text(pickPhotosLabel)
                                 .font(.system(size: 11, weight: .bold))
                                 .multilineTextAlignment(.center)
                         }

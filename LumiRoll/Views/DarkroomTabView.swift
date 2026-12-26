@@ -199,11 +199,12 @@ struct DarkroomTabView: View {
             .buttonStyle(.plain)
 
             // Import From Photos Library
+            let importTitle = settings.t("Import", "选照片")
             PhotosPicker(selection: $pickerItem, matching: .images) {
                 HStack(spacing: 4) {
                     Image(systemName: "photo.badge.plus")
                         .font(.system(size: 12))
-                    Text(settings.t("Import", "选照片"))
+                    Text(importTitle)
                         .font(.system(size: 11.5, weight: .bold))
                 }
                 .foregroundColor(.black)

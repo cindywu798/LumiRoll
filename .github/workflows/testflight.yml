@@ -8,6 +8,15 @@ on:
       - 'docs/**'
       - '.github/workflows/asc-maintenance.yml'
   workflow_dispatch:
+    inputs:
+      runner:
+        description: 'macOS runner image'
+        required: false
+        default: 'macos-15'
+        type: choice
+        options:
+          - macos-15
+          - macos-26
 
 concurrency:
   group: testflight-${{ github.ref }}
@@ -23,7 +32,7 @@ env:
 jobs:
   build-and-upload:
     name: Archive, Cloud-Sign & Upload to TestFlight
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner || 'macos-15' }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
