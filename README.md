@@ -34,4 +34,4 @@ LumiRoll turns your iPhone into a tactile brushed-titanium 35mm film camera, phy
 
 ## Automated CI/CD (GitHub Actions → Apple Cloud Signing → TestFlight)
 
-Push to `main` or run **Actions → Build & Deploy to TestFlight** to archive on `xcode-27`, auto-register `com.cindy.LumiRoll`, cloud-sign via App Store Connect API, and upload straight to TestFlight.
+Push to `main` or run **Actions → Build & Deploy to TestFlight** to archive on `macos-26`, auto-register `com.cindy.LumiRoll`, cloud-sign via App Store Connect API, and upload straight to TestFlight.
