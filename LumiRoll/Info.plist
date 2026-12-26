@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>LumiRoll</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>LumiRoll uses your camera for live 35mm analog film photography, instant prints, and 4-cut photo booth sessions. All image processing runs 100% locally on your iPhone. / 光卷暗房需要使用相机进行实时胶片拍摄、拍立得与人生四格连拍，所有图像处理 100% 在本机离线完成。</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>LumiRoll accesses photos you select so you can develop them with analog film emulsions, cinema frames, and 4-cut photo strips locally on your device. / 光卷暗房需要访问你选中的相册照片，以在本地进行胶片暗房调色、电影相框与人生四格拼图。</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>LumiRoll saves your developed film prints, instant cards, 4-cut photo strips, and contact sheets directly to your Photos library. / 光卷暗房需要将冲洗完成的胶片作品、拍立得卡片、人生四格与接触印相海报保存到你的相册。</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>
